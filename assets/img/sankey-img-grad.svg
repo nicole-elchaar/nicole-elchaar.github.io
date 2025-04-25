@@ -1,0 +1,88 @@
+<svg height="400" width="600" xmlns="http://www.w3.org/2000/svg">
+<title>Your Diagram Title</title>
+<!-- Generated with SankeyMATIC: 4/9/2023, 9:39:50 PM -->
+<g transform="translate(12,18)">
+<g id="sankey_flows">
+<path id="flow10" d="M7 171.7C121.25 171.7 121.25 167.54444 235.5 167.54444" fill="none" stroke-width="167.4" stroke="#ff7f0e" opacity="0.2"><title>Graduate → CSE: 27</title></path>
+<path id="flow0" d="M242.5 93.14444C405.75 93.14444 405.75 22.5 569 22.5" fill="none" stroke-width="18.6" stroke="#17becf" opacity="0.2"><title>CSE → Principle and Practice of Parallel Computing: 3</title></path>
+<path id="flow1" d="M242.5 111.74444C405.75 111.74444 405.75 57.72222 569 57.72222" fill="none" stroke-width="18.6" stroke="#ff7f0e" opacity="0.2"><title>CSE → Independent Study: 3</title></path>
+<path id="flow2" d="M242.5 130.34444C405.75 130.34444 405.75 92.94444 569 92.94444" fill="none" stroke-width="18.6" stroke="#2ca02c" opacity="0.2"><title>CSE → Advanced Programming Techniques: 3</title></path>
+<path id="flow3" d="M242.5 148.94444C405.75 148.94444 405.75 128.16667 569 128.16667" fill="none" stroke-width="18.6" stroke="#d62728" opacity="0.2"><title>CSE → Big Data Analytics: 3</title></path>
+<path id="flow4" d="M242.5 167.54444C405.75 167.54444 405.75 163.38889 569 163.38889" fill="none" stroke-width="18.6" stroke="#9467bd" opacity="0.2"><title>CSE → Computer Vision: 3</title></path>
+<path id="flow5" d="M242.5 186.14444C405.75 186.14444 405.75 198.61111 569 198.61111" fill="none" stroke-width="18.6" stroke="#8c564b" opacity="0.2"><title>CSE → Theory of Social Computing: 3</title></path>
+<path id="flow6" d="M242.5 204.74444C405.75 204.74444 405.75 233.83333 569 233.83333" fill="none" stroke-width="18.6" stroke="#e377c2" opacity="0.2"><title>CSE → Artificial Intelligence Theory and Practice: 3</title></path>
+<path id="flow7" d="M242.5 223.34444C405.75 223.34444 405.75 269.05556 569 269.05556" fill="none" stroke-width="18.6" stroke="#7f7f7f" opacity="0.2"><title>CSE → Network Security: 3</title></path>
+<path id="flow8" d="M242.5 241.94444C405.75 241.94444 405.75 304.27778 569 304.27778" fill="none" stroke-width="18.6" stroke="#bcbd22" opacity="0.2"><title>CSE → Media Forensics: 3</title></path>
+<path id="flow9" d="M242.5 302.1C405.75 302.1 405.75 339.5 569 339.5" fill="none" stroke-width="18.6" stroke="#17becf" opacity="0.2"><title>FIN → Data Science for Finance: 3</title></path>
+<path id="flow11" d="M7 264.7C121.25 264.7 121.25 302.1 235.5 302.1" fill="none" stroke-width="18.6" stroke="#ff7f0e" opacity="0.2"><title>Graduate → FIN: 3</title></path>
+</g>
+<g id="sankey_nodes">
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r0" class="for_r0" x="569" y="13.2" height="18.6" width="7" fill="#17becf" fill-opacity="1"><title>Principle and Practice of Parallel Computing:
+3</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r1" class="for_r1" x="284.5" y="83.84444" height="167.4" width="7" fill="#1f77b4" fill-opacity="1" transform="translate(-49,0)"><title>CSE:
+27</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r2" class="for_r2" x="569" y="48.42222" height="18.6" width="7" fill="#ff7f0e" fill-opacity="1"><title>Independent Study:
+3</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r3" class="for_r3" x="569" y="83.64444" height="18.6" width="7" fill="#2ca02c" fill-opacity="1"><title>Advanced Programming Techniques:
+3</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r4" class="for_r4" x="569" y="118.86667" height="18.6" width="7" fill="#d62728" fill-opacity="1"><title>Big Data Analytics:
+3</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r5" class="for_r5" x="569" y="154.08889" height="18.6" width="7" fill="#9467bd" fill-opacity="1"><title>Computer Vision:
+3</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r6" class="for_r6" x="569" y="189.31111" height="18.6" width="7" fill="#8c564b" fill-opacity="1"><title>Theory of Social Computing:
+3</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r7" class="for_r7" x="569" y="224.53333" height="18.6" width="7" fill="#e377c2" fill-opacity="1"><title>Artificial Intelligence Theory and Practice:
+3</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r8" class="for_r8" x="569" y="259.75556" height="18.6" width="7" fill="#7f7f7f" fill-opacity="1"><title>Network Security:
+3</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r9" class="for_r9" x="569" y="294.97778" height="18.6" width="7" fill="#bcbd22" fill-opacity="1"><title>Media Forensics:
+3</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r10" class="for_r10" x="569" y="330.2" height="18.6" width="7" fill="#17becf" fill-opacity="1"><title>Data Science for Finance:
+3</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r11" class="for_r11" x="284.5" y="292.8" height="18.6" width="7" fill="#1f77b4" fill-opacity="1" transform="translate(-49,0)"><title>FIN:
+3</title></rect>
+</g>
+<g class="node" style="touch-action: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+<rect id="r12" class="for_r12" x="0" y="88" height="186" width="7" fill="#ff7f0e" fill-opacity="1"><title>Graduate:
+30</title></rect>
+</g>
+</g>
+<g id="sankey_labels" font-family="sans-serif" font-size="16px" font-weight="400" fill="#000000">
+<text id="label0" class="for_r0" text-anchor="end" x="562.7" y="22.5" dy="5.2844447517395015">Principle and Practice of Parallel Computing: 3</text>
+<text id="label1" class="for_r1" text-anchor="end" x="278.2" y="167.54444" dy="5.2844447517395015" transform="translate(-49,0)">CSE: 27</text>
+<text id="label2" class="for_r2" text-anchor="end" x="562.7" y="57.72222" dy="5.2844447517395015">Independent Study: 3</text>
+<text id="label3" class="for_r3" text-anchor="end" x="562.7" y="92.94444" dy="5.2844447517395015">Advanced Programming Techniques: 3</text>
+<text id="label4" class="for_r4" text-anchor="end" x="562.7" y="128.16667" dy="5.2844447517395015">Big Data Analytics: 3</text>
+<text id="label5" class="for_r5" text-anchor="end" x="562.7" y="163.38889" dy="5.2844447517395015">Computer Vision: 3</text>
+<text id="label6" class="for_r6" text-anchor="end" x="562.7" y="198.61111" dy="5.2844447517395015">Theory of Social Computing: 3</text>
+<text id="label7" class="for_r7" text-anchor="end" x="562.7" y="233.83333" dy="5.2844447517395015">Artificial Intelligence Theory and Practice: 3</text>
+<text id="label8" class="for_r8" text-anchor="end" x="562.7" y="269.05556" dy="5.2844447517395015">Network Security: 3</text>
+<text id="label9" class="for_r9" text-anchor="end" x="562.7" y="304.27778" dy="5.2844447517395015">Media Forensics: 3</text>
+<text id="label10" class="for_r10" text-anchor="end" x="562.7" y="339.5" dy="5.2844447517395015">Data Science for Finance: 3</text>
+<text id="label11" class="for_r11" text-anchor="end" x="278.2" y="302.1" dy="5.2844447517395015" transform="translate(-49,0)">FIN: 3</text>
+<text id="label12" class="for_r12" text-anchor="start" x="13.3" y="181" dy="5.2844447517395015">Graduate: 30</text>
+</g>
+</g></svg>

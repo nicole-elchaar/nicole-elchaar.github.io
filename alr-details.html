@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- #include virtual="head.html" -->
+
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <title>Nicole ElChaar - Automated Lip Reading Details</title>
+    <meta content="" name="description" />
+    <meta content="" name="keywords" />
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.ico" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+      rel="stylesheet"
+    />
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+    <!-- Template Main CSS File -->
+    <link href="assets/css/style.css" rel="stylesheet" />
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-6PCZPP784C"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-6PCZPP784C");
+    </script>
+
+    <!-- =======================================================
+  * Template Name: MyResume - v4.2.0
+  * Template URL: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+  </head>
+
+  <body>
+    <main id="main">
+      <!-- ======= Portfolio Details Section ======= -->
+      <section id="portfolio-details" class="portfolio-details">
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-lg-8">
+              <div class="portfolio-details-slider swiper-container">
+                <div class="swiper-wrapper align-items-center">
+                  <div class="swiper-slide">
+                    <img src="assets/img/portfolio/alr-details-1.png" alt="" />
+                  </div>
+
+                  <div class="swiper-slide">
+                    <img src="assets/img/portfolio/alr-details-2.gif" alt="" />
+                  </div>
+
+                  <div class="swiper-slide">
+                    <img src="assets/img/portfolio/alr-details-3.png" alt="" />
+                  </div>
+
+                  <div class="swiper-slide">
+                    <img src="assets/img/portfolio/alr-details-4.gif" alt="" />
+                  </div>
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="portfolio-info">
+                <h3>Project Information</h3>
+                <ul>
+                  <li>
+                    <strong>Title</strong>: Automated Lip Reading with an
+                    Hourglass Network
+                  </li>
+                  <li>
+                    <strong>Tech</strong>: Python (PyTorch, OpenCV, PySpark)
+                  </li>
+                  <li><strong>Date</strong>: September 2022 - November 2022</li>
+                  <li>
+                    <strong>Report</strong>:
+                    <a
+                      href="assets/alr-report.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      View PDF
+                    </a>
+                  </li>
+                  <li>
+                    <strong>Presentation</strong>:
+                    <a
+                      href="https://docs.google.com/presentation/d/1Jb1jaJvRPcFln9eO9uSs98TFtYV9cgQP-zEzSE8sxok/edit?usp=sharing"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      View Slides
+                    </a>
+                  </li>
+                  <li>
+                    <strong>Code</strong>:
+                    <a
+                      href="mailto:njelchaar&#064;gmail&#046;com?subject=Interested in Automated Lip Reading"
+                    >
+                      Please reach out!
+                    </a>
+                    We borrowed heavily from
+                    <a
+                      href="https://ieeexplore.ieee.org/document/9456014/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >An Efficient Software for Building Lip Reading Models
+                      Without Pains</a
+                    >, so feel free to start there.
+                  </li>
+                </ul>
+              </div>
+              <div class="portfolio-description">
+                <h2>About</h2>
+                <p>
+                  For my Computer Vision final project, I teamed up with another
+                  student to build an Automated Lip Reading Network.
+                </p>
+                <h3>Motivation</h3>
+                <p>
+                  Our motivation stemmed from the many uses of automated lip
+                  reading. From recovering text from CCTV videos to live
+                  audio-interpretation services for the deaf, automated lip
+                  reading is a powerful tool. It is also a common vision
+                  problem. The literature points to dozens of papers on the
+                  topic.
+                </p>
+                <p>
+                  We wanted to build off of the literature by trying to use a
+                  stacked hourglass network. Stacked hourglasses were recently
+                  found to be effective in human pose estimation (think wooden
+                  artist mannequins!) and are excellent at learning movements at
+                  different scales. They have not yet been applied to lip
+                  reading problems, and we wanted to see if it could pick up
+                  both larger facial expressions and the subtle movements of the
+                  lips.
+                </p>
+                <h3>Implementation</h3>
+                <p>
+                  We started with the
+                  <a
+                    href="https://www.robots.ox.ac.uk/~vgg/data/lip_reading/lrw1.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >LRW dataset</a
+                  >
+                  which is a collection of videos of 500 spoken English words
+                  and is typically the benchmark for lip reading research. The
+                  training set contains 800-1000 videos per word, and the
+                  validation and test sets include 50 videos per word. The
+                  videos primarily come from British news broadcasts.
+                </p>
+                <p>
+                  To validate our model, we compared it with a ResNet-18 model
+                  as a baseline as it was found to perform almost as well as the
+                  state-of-the-art models in the literature.
+                </p>
+                <h3>The Details</h3>
+                <p>
+                  Please take a look at our final report and presentation for
+                  more information!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Portfolio Details Section -->
+    </main>
+    <!-- End #main -->
+
+    <div id="preloader"></div>
+    <a
+      href="#"
+      class="back-to-top d-flex align-items-center justify-content-center"
+      ><i class="bi bi-arrow-up-short"></i
+    ></a>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/purecounter/purecounter.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/typed.js/typed.min.js"></script>
+    <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+
+    <!-- Template Main JS File -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

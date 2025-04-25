@@ -1,0 +1,12 @@
+theme: jekyll-theme-cayman
+
+plugins:
+  - jekyll-sitemap
+
+defaults:
+  -
+    scope:
+      path:     "*/*"
+    values:
+      sitemap:  false
+    
