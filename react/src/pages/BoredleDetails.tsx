@@ -45,10 +45,10 @@ const BoredleDetails = () => {
 <li><strong>Date</strong>: May 2022</li>
 <li>
 <strong>Demo</strong>:
-                    <s>https://rammn.herokuapp.com</s>
+  <s>https://rammn.herokuapp.com</s>
 <br/>
 <a href="mailto:njelchaar@gmail.com?subject=Interested in Boredle">Our Heroku deployment is currently down. Please reach out
-                      if you would like to see a demo.</a>
+        if you would like to see a demo.</a>
 </li>
 </ul>
 </div>
