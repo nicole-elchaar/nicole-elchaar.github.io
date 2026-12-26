@@ -85,7 +85,7 @@ const BlockchainDetails = () => {
 
 </main>
 
-<div id="preloader"></div>
+
 <a className="back-to-top d-flex align-items-center justify-content-center" href="#"><i className="bi bi-arrow-up-short"></i></a>
     </Layout>
   );

@@ -1,7 +1,77 @@
+import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Layout from '../components/Layout';
 
+declare global {
+  interface Window {
+    Typed?: new (el: Element, options: Record<string, unknown>) => { destroy: () => void };
+    AOS?: { init: (options?: Record<string, unknown>) => void; refreshHard: () => void };
+  }
+}
+
 const Home = () => {
+  useEffect(() => {
+    // 1. Initialize Typed.js on the hero typing span
+    let typedInstance: { destroy: () => void } | null = null;
+    const typedEl = document.querySelector('.typed');
+    if (typedEl && window.Typed) {
+      document.querySelectorAll('.typed-cursor').forEach((c) => c.remove());
+      const itemsAttr = typedEl.getAttribute('data-typed-items') || '';
+      const strings = itemsAttr.split(',').map((s) => s.trim()).filter(Boolean);
+      if (strings.length > 0) {
+        typedEl.textContent = '';
+        typedInstance = new window.Typed(typedEl, {
+          strings,
+          loop: true,
+          typeSpeed: 100,
+          backSpeed: 50,
+          backDelay: 2000,
+        });
+      }
+    }
+
+    // 2. Keep proficiency bars at 0% until scrolled into view, then animate to target level
+    const progressBars = document.querySelectorAll<HTMLElement>('.progress .progress-bar');
+    progressBars.forEach((bar) => {
+      bar.style.width = '0%';
+      bar.style.transition = 'width 1s ease-in-out';
+    });
+
+    const skillsSection = document.querySelector('.skills-content');
+    let skillsObserver: IntersectionObserver | null = null;
+    if (skillsSection) {
+      skillsObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              progressBars.forEach((bar) => {
+                const val = bar.getAttribute('aria-valuenow');
+                if (val) {
+                  bar.style.width = `${val}%`;
+                }
+              });
+              skillsObserver?.disconnect();
+            }
+          });
+        },
+        { threshold: 0.25 }
+      );
+      skillsObserver.observe(skillsSection);
+    }
+
+    // 3. Refresh AOS animations if loaded
+    if (window.AOS) {
+      window.AOS.init({ duration: 500, offset: 60, easing: 'ease-out', once: true });
+      window.AOS.refreshHard();
+    }
+
+    return () => {
+      if (typedInstance) {
+        typedInstance.destroy();
+      }
+    };
+  }, []);
+
   return (
     <Layout>
 <i className="bi bi-list mobile-nav-toggle d-xl-none"></i>
@@ -11,9 +81,7 @@ const Home = () => {
 <section className="d-flex flex-column justify-content-center" id="hero">
 <div className="container" data-aos="zoom-in" data-aos-delay="100">
 <h1>Hi, my name is Nicole ElChaar</h1>
-<p>
-          I'm
-          <span className="typed" data-typed-items="a software engineer, solving problems at Lazarus AI"></span>
+<p style={{ whiteSpace: "nowrap" }}>I\'m <span className="typed" data-typed-items="a software engineer, solving problems at Lazarus AI"></span>
 </p>
 <div className="social-links">
 <a aria-label="Link to Nicole ElChaar's Github" className="github" href="https://github.com/nicole-elchaar" rel="noopener noreferrer" target="_blank"><i className="bx bxl-github"></i></a>
@@ -637,7 +705,7 @@ const Home = () => {
 
 
 
-<div id="preloader"></div>
+
 <a aria-label="Link to Top of Page" className="back-to-top d-flex align-items-center justify-content-center" href="#"><i className="bi bi-arrow-up-short"></i></a>
     </Layout>
   );

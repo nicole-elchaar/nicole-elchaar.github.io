@@ -107,7 +107,7 @@ const Tutoring = () => {
 
 
 
-<div id="preloader"></div>
+
 <a aria-label="Link to Top of Page" className="back-to-top d-flex align-items-center justify-content-center" href="#"><i className="bi bi-arrow-up-short"></i></a>
     </Layout>
   );
